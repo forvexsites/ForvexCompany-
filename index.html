@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Forvex Company - Sua fonte premium de e-books transformadores. Conhecimento digital a um clique!">
+    <title>Forvex Company - E-books Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="components/testimonial.js"></script>
+    <script src="components/product-card.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#1e40af',
+                        accent: '#3b82f6'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-gray-50">
+    <custom-navbar></custom-navbar>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-r from-primary to-secondary text-white py-20">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">Transforme seu conhecimento com nossos e-books</h1>
+                <p class="text-xl mb-8">Acesso imediato aos melhores conteúdos digitais da Forvex Company</p>
+                <a href="#products" class="bg-white text-primary font-bold py-3 px-8 rounded-full hover:bg-gray-100 transition duration-300 inline-flex items-center">
+                    Explorar E-books <i data-feather="arrow-right" class="ml-2"></i>
+                </a>
+            </div>
+            <div class="md:w-1/2">
+                <img src="http://static.photos/technology/1024x576/10" alt="Pessoa lendo e-book" class="rounded-lg shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="products" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Nossos E-books em Destaque</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <custom-product-card 
+                    title="Domine o Marketing Digital" 
+                    price="97.90" 
+                    image="http://static.photos/business/640x360/5"
+                    kiwify-link="#">
+                    Aprenda todas as estratégias para dominar o marketing digital em 30 dias.
+                </custom-product-card>
+                
+                <custom-product-card 
+                    title="Finanças Pessoais" 
+                    price="79.90" 
+                    image="http://static.photos/finance/640x360/7"
+                    kiwify-link="#">
+                    Controle seu dinheiro e alcance a liberdade financeira com métodos comprovados.
+                </custom-product-card>
+                
+                <custom-product-card 
+                    title="Produtividade Extrema" 
+                    price="89.90" 
+                    image="http://static.photos/office/640x360/9"
+                    kiwify-link="#">
+                    Técnicas para triplicar sua produtividade e ter mais tempo livre.
+                </custom-product-card>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">O que nossos clientes dizem</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <custom-testimonial 
+                    name="Carlos Silva" 
+                    role="Empreendedor" 
+                    image="http://static.photos/people/200x200/1">
+                    Os e-books da Forvex mudaram completamente minha abordagem de negócios. Altamente recomendado!
+                </custom-testimonial>
+                
+                <custom-testimonial 
+                    name="Ana Paula" 
+                    role="Gerente de Marketing" 
+                    image="http://static.photos/people/200x200/2">
+                    Conteúdo de alta qualidade com aplicação prática imediata. Vale cada centavo!
+                </custom-testimonial>
+                
+                <custom-testimonial 
+                    name="Roberto Costa" 
+                    role="Consultor Financeiro" 
+                    image="http://static.photos/people/200x200/3">
+                    Nunca vi material tão bem estruturado e fácil de aplicar. Com certeza comprarei mais!
+                </custom-testimonial>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <img src="http://static.photos/workspace/640x360/15" alt="Equipe Forvex" class="rounded-lg shadow-lg">
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h2 class="text-3xl font-bold mb-6">Sobre a Forvex Company</h2>
+                    <p class="text-lg mb-6">Desde 2018, a Forvex Company tem se dedicado a criar conteúdos digitais transformadores que empoderam indivíduos e negócios.</p>
+                    <p class="text-lg mb-8">Nossa missão é democratizar o conhecimento de alta qualidade através de e-books acessíveis, práticos e com aplicação imediata.</p>
+                    <a href="#contact" class="bg-primary text-white font-bold py-3 px-8 rounded-full hover:bg-secondary transition duration-300 inline-flex items-center">
+                        Fale Conosco <i data-feather="message-square" class="ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Entre em Contato</h2>
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h3 class="text-xl font-bold mb-4">Informações de Contato</h3>
+                    <div class="mb-6 flex items-start">
+                        <i data-feather="mail" class="mr-4 text-primary"></i>
+                        <div>
+                            <p class="font-semibold">Email</p>
+                            <p>forvex38@gamil.com</p>
+                        </div>
+                    </div>
+                    <div class="mb-6 flex items-start">
+                        <i data-feather="phone" class="mr-4 text-primary"></i>
+                        <div>
+                            <p class="font-semibold">Telefone</p>
+                            <p>(62) 99605-9124</p>
+                        </div>
+                    </div>
+                    <div class="flex space-x-4">
+                        <a href="https://www.facebook.com/share/17QcMhwxws/" class="bg-blue-600 text-white p-3 rounded-full hover:bg-blue-700 transition duration-300">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="https://x.com/Forvex7?t=uM9dKX-4OX9RmYN3eDzkmg&s=09" class="bg-blue-400 text-white p-3 rounded-full hover:bg-blue-500 transition duration-300">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="https://www.instagram.com/forvex.company7?igsh=MThkOHg2b3NwYXV3aQ==" class="bg-pink-600 text-white p-3 rounded-full hover:bg-pink-700 transition duration-300">
+                            <i data-feather="instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Nome</label>
+                            <input type="text" id="name" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary p-3 border">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                            <input type="email" id="email" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary p-3 border">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Mensagem</label>
+                            <textarea id="message" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary p-3 border"></textarea>
+                        </div>
+                        <button type="submit" class="bg-primary text-white font-bold py-3 px-8 rounded-full hover:bg-secondary transition duration-300 inline-flex items-center">
+                            Enviar Mensagem <i data-feather="send" class="ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script>
+        feather.replace();
+    </script>
+    <script src="script.js"></script>
+
+</body>
+</html>
